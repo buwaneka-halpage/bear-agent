@@ -1,0 +1,30 @@
+{
+  "title": "Bear Agent",
+  "theme": "studio",
+  "size": "16:9",
+  "voice": "af_heart",
+  "music": {
+    "volume": 0.35
+  },
+  "captions": "auto",
+  "cover": "hook@end",
+  "defaults": "0.6",
+  "brand": {
+    "accent": "#d9463b",
+    "background": "#f7f4ef",
+    "font": "Inter",
+    "headline": "Instrument Serif"
+  },
+  "watermark": false,
+  "heard": {
+    "Bear": [
+      "bare"
+    ],
+    "Organize": [
+      "Organized"
+    ],
+    "Claude": [
+      "cloud"
+    ]
+  }
+}

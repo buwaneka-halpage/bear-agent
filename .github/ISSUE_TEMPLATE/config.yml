@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/buwaneka-halpage/bear-agent/security/advisories/new
+    about: Please report security issues privately.
+  - name: Bear app support
+    url: https://bear.app/faq/
+    about: Questions about Bear itself go to Shiny Frog.

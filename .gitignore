@@ -1,0 +1,17 @@
+# Swift / Xcode
+BearAgent/.build/
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+DerivedData/
+
+# Build output from scripts/build-app.sh
+build/
+
+# Video build caches (sources live in docs/video)
+docs/video/out/
+docs/video/.cache/
+docs/video/voice/
+
+# macOS
+.DS_Store
